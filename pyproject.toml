@@ -1,0 +1,20 @@
+[project]
+name = "applicationtailor"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.32.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
