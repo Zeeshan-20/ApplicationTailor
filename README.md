@@ -4,6 +4,9 @@ An AI agent that writes a cover letter for a job posting using only facts from y
 
 Cover-letter tools tend to invent skills, projects and experience. This project is designed around that problem. The agent writes the letter but is not allowed to make things up, and you make the final decision.
 
+<img width="1792" height="1033" alt="applicatioTailor" src="https://github.com/user-attachments/assets/7bed1fa0-59b6-4ccf-8fd6-856c077e5a35" />
+
+
 ## How it works
 
 ```
